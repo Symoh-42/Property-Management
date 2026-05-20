@@ -1,0 +1,19 @@
+
+@import "tailwindcss";
+
+@theme {
+  /* Fonts */
+  --font-sans: "DM Sans", sans-serif;
+  --font-display: "Syne", sans-serif;
+
+  /* Brand Colors */
+  --color-brand-50:  #eef5ff;
+  --color-brand-100: #d9e8ff;
+  --color-brand-200: #bcd5fe;
+  --color-brand-400: #7ab0fb;
+  --color-brand-500: #3b82f6;
+  --color-brand-600: #1d5fc4;
+  --color-brand-700: #1447a0;
+  --color-brand-800: #163380;
+  --color-brand-900: #142860;
+}
